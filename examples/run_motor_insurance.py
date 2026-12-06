@@ -61,7 +61,7 @@ def load_panel_data(mat_path, T_total=5, T_train=4):
 
 
 def main():
-    data_path = Path(__file__).resolve().parent.parent / "dataex5_2.mat"
+    data_path = Path(__file__).resolve().parent.parent / "data" / "dataex5_2.mat"
     Y, X, Y_prev, X_curr = load_panel_data(data_path, T_total=5, T_train=4)
 
     M = 3
